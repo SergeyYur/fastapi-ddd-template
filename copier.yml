@@ -1,0 +1,15 @@
+_min_copier_version: "9.0.0"
+
+_exclude:
+  - ".git"
+  - "uv.lock"
+
+project_name:
+    type: str
+    help: What is your project name?
+
+project_description:
+  type: str
+  help: What is your project description?
+
+_default_destination: "{{ project_name }}"

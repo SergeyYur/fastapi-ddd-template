@@ -1,0 +1,4 @@
+include:
+  - project: ${GITLAB_CI_PROJECT}
+    file: ${GITLAB_CI_FILE}
+    ref: ${GITLAB_CI_BRANCH}

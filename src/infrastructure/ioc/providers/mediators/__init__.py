@@ -1,0 +1,3 @@
+from infrastructure.ioc.providers.mediators.command import CommandMediatorProvider
+from infrastructure.ioc.providers.mediators.event import EventMediatorProvider
+from infrastructure.ioc.providers.mediators.query import QueryMediatorProvider
